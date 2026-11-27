@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealScope — Black Friday deals, checked by hand</title>
+<meta name="description" content="Real Black Friday 2026 deals, each checked against its store with the time, the source and an honest verdict.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-in">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">◎</span>
+      <div>
+        <h1>DealScope</h1>
+        <p class="tag">Black Friday deals, checked by hand — no inflated anchors passed off as bargains.</p>
+      </div>
+    </div>
+    <p id="summary" class="summary"></p>
+  </div>
+</header>
+
+<section id="controls" class="wrap controls">
+  <div class="row">
+    <input id="search" type="search" placeholder="Search deals, stores, categories…" aria-label="Search deals">
+    <select id="storeSel" aria-label="Store"></select>
+    <select id="minSel" aria-label="Minimum discount">
+      <option value="0">Any discount</option>
+      <option value="20">20% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+    <select id="sortSel" aria-label="Sort deals"></select>
+  </div>
+  <div id="chips" class="chips" role="group" aria-label="Categories"></div>
+  <p id="resultCount" class="count"></p>
+</section>
+
+<main class="wrap">
+  <section id="listView"></section>
+  <section id="detailView" hidden></section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Every price here was read on the store's own page or a named deal roundup on Nov 27, 2026 (UTC),
+    and each card shows when it was checked and where. Prices move fast during Black Friday — the store
+    page is the final word. Verdicts call out weak deals too: a big percentage off a price nobody charges
+    is not a bargain.</p>
+  </div>
+</footer>
+
+<script type="module" src="ui/app.js"></script>
+</body>
+</html>
